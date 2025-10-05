@@ -25,7 +25,7 @@ public class DremioService {
 
     private final URI baseURI = URI.create("http://localhost:9047");
     private final String user = "user";
-    private final String password = "M@yszka789";
+    private final String password = "password";
 
     private final WebClient webClient;
 
